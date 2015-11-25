@@ -37,7 +37,7 @@ Deoarece proiectul are la bază desenarea de obiecte 2D, evident pentru partea d
 
 ##### 2.1 Fabric Js
 
-Fabric JS este o librarie Javascript care faciliteaza interactiunea cu elementul <canvas> din HTML5, oferind suport pentru multe din functionalitatile pe care vrem sa le implementam.
+Fabric JS este o librarie Javascript care faciliteaza interactiunea cu elementul `canvas` din HTML5, oferind suport pentru multe din functionalitatile pe care vrem sa le implementam.
 
 #### Back-end
 
