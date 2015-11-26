@@ -7,7 +7,10 @@ Ce logo ne va reprezenta aplicatia?
 
 Aplicatia noastra vine in ajutorul utilizatorului pentru a putea edita fotografiile personale, din aceasta cauza pentru logo am pornit de la ideea de camera fotografica.
 
-https://drive.google.com/file/d/0B0XnhrocLpuuWmY3SjEtREZHbUk/view?usp=sharing
+![](https://github.com/Robertmw/cliw/blob/master/images/forma_initiala.png?raw=true)
+![](https://github.com/Robertmw/cliw/blob/master/images/logo_2.png?raw=true)
+![](https://github.com/Robertmw/cliw/blob/master/images/logo_5.png?raw=true)
+![](https://github.com/Robertmw/cliw/blob/master/images/logo_alb.png?raw=true)
 
 Pentru ca userul sa se gandeasca la editare sau efecte ,am adaugat forme/umbre care sa dea idee de efecte speciale. 
 
