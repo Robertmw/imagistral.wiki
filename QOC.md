@@ -8,9 +8,7 @@ Ce logo ne va reprezenta aplicatia?
 Aplicatia noastra vine in ajutorul utilizatorului pentru a putea edita fotografiile personale, din aceasta cauza pentru logo am pornit de la ideea de camera fotografica.
 
 ![](https://github.com/Robertmw/cliw/blob/master/images/forma_initiala.png?raw=true)
-![](https://github.com/Robertmw/cliw/blob/master/images/logo_2.png?raw=true)
-![](https://github.com/Robertmw/cliw/blob/master/images/logo_5.png?raw=true)
-![](https://github.com/Robertmw/cliw/blob/master/images/logo_alb.png?raw=true)
+![](https://github.com/Robertmw/cliw/blob/master/images/logo_final_2.png?raw=true)
 
 Pentru ca userul sa se gandeasca la editare sau efecte ,am adaugat forme/umbre care sa dea idee de efecte speciale. 
 
@@ -27,7 +25,7 @@ Dupa potrivirea culorilor si textului am ajuns la varianta finala.
 1. Userii pot vota si, pe baza acestuia, va exista un top al lucrarilor +3p
 2. Recunoasterea e implicita, nu e nevoie de o astfel de optiune -3p
 3. Un user va aparea in "spotlight" pe prima pagina +2p
-
+![](https://github.com/Robertmw/cliw/blob/master/images/paleta_culori.png?raw=true)
 Am decis, astfel, ca lucrarile adaugate pe wall vor putea fi votate de catre ceilalti utilizatori. De asemenea, vom face si un "spotlight" pentru cea mai buna lucrare din ultimele 24 de ore, 3 zile, 7 zile, 30 de zile sau dintre toate lucrarile.
 
 ###Cum se poate face logarea?
