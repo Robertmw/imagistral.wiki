@@ -5,6 +5,12 @@ Aplicația va avea și un perete unde vor fi expuse pozele cu opțiunea de filtr
 
 Aplicatia trebuie sa fie user-friendly si securizata (sa asigure protectia informatiilor personale puse la dispozitie de utilizator).
 
+## Echipa
+- Mosnegutu Ioana A4
+- Turnea Diana B6
+- Bicu Vlad A6
+- Pamfile Robert A6
+
 ## Actorii
 
 Diferite tipuri de utilizator
