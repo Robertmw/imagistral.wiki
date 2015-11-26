@@ -46,7 +46,7 @@ Pentru a usura experienta utilizatorului am decis sa facem logare atat prin rete
 3. Ambele optiuni +4p
 
 
-
+###Etape logo:
 
 ![](https://github.com/Robertmw/cliw/blob/master/images/forma_initiala.png?raw=true)
 ![](https://github.com/Robertmw/cliw/blob/master/images/logo_4.png)
