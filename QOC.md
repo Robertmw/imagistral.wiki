@@ -7,8 +7,11 @@ Ce logo ne va reprezenta aplicatia?
 
 Aplicatia noastra vine in ajutorul utilizatorului pentru a putea edita fotografiile personale, din aceasta cauza pentru logo am pornit de la ideea de camera fotografica.
 
-![](https://github.com/Robertmw/cliw/blob/master/images/forma_initiala.png?raw=true)
+
 ![](https://github.com/Robertmw/cliw/blob/master/images/logo_final_2.png?raw=true)
+
+
+
 
 Pentru ca userul sa se gandeasca la editare sau efecte ,am adaugat forme/umbre care sa dea idee de efecte speciale. 
 
@@ -41,3 +44,9 @@ Pentru a usura experienta utilizatorului am decis sa facem logare atat prin rete
 1. Local +2p
 2. De pe retelele sociale 0p
 3. Ambele optiuni +4p
+
+
+
+
+![](https://github.com/Robertmw/cliw/blob/master/images/forma_initiala.png?raw=true)
+![](https://github.com/Robertmw/cliw/blob/master/images/logo_4.png)
