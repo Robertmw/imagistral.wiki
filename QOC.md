@@ -49,4 +49,8 @@ Pentru a usura experienta utilizatorului am decis sa facem logare atat prin rete
 ###Etape logo:
 
 ![](https://github.com/Robertmw/cliw/blob/master/images/forma_initiala.png?raw=true)
+![](https://github.com/Robertmw/cliw/blob/master/images/logo_1.png)
+![](https://github.com/Robertmw/cliw/blob/master/images/logo_2.png)
+![](https://github.com/Robertmw/cliw/blob/master/images/logo_3.png)
 ![](https://github.com/Robertmw/cliw/blob/master/images/logo_4.png)
+![](https://github.com/Robertmw/cliw/blob/master/images/logo_5.png)
