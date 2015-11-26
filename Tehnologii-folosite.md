@@ -39,6 +39,14 @@ Deoarece proiectul are la bază desenarea de obiecte 2D, evident pentru partea d
 
 Fabric JS este o librarie Javascript care faciliteaza interactiunea cu elementul `canvas` din HTML5, oferind suport pentru multe din functionalitatile pe care vrem sa le implementam.
 
+##### 3. CSS
+
+Cascading Style Sheets, sau CSS pe scurt, este un standard simplu al zilelor noastre, ce ofera designerilor/programatorilor un mod eficient de a controla modul de prezentare a paginilor "WEB". In zilele noastre CSS a ajuns sa fie in mod primar, un limbaj folosit exclusiv doar pentru web design. 
+
+##### 3.1 LESS Preprocessor
+
+LESS este un limbaj dinamic de foi de stiluri care se compileaza in limbaj CSS. Acesta vine cu o serie de features cum ar fi: nesting, variabile, mixins, functii si operatii etc.
+
 #### Back-end
 
 ##### 1. Node Js
