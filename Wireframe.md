@@ -1,1 +1,1 @@
-![](https://github.com/Robertmw/cliw/blob/master/public/src/img/logo_fara_scris.png?raw=true)
+![](http://imgur.com/E37oOlQ)
