@@ -2,27 +2,27 @@
 
 Ce logo ne va reprezenta aplicatia?
 
-1. Camera foto +3
-2. Pensula -2
+1. Camera foto +3 puncte
+2. Pensula -2 puncte
 
-Aplicatia noastra vine in ajutorul utilizatorului pentru a putea edita fotografiile personale, din aceasta cauza pentru logo am pornit de la ideea de camera fotografica.
+In urma votului am decis ca cel mai bun argument pt alegerea logo-ului este ca aplicatia noastra vine in ajutorul utilizatorului pentru a putea edita fotografiile personale, din aceasta cauza am continuat de la ideea de camera fotografica.
 
+Adaugari: Pentru ca userul sa se gandeasca la editare sau efecte ,am adaugat forme/umbre care sa dea idee de efecte speciale. 
 
 ![](https://github.com/Robertmw/cliw/blob/master/images/logo_final_2.png?raw=true)
 
 
 
-
-Pentru ca userul sa se gandeasca la editare sau efecte ,am adaugat forme/umbre care sa dea idee de efecte speciale. 
-
 ###Ce paleta de culori vom folosi?
 
-1. Nuante de verde +2p
-2. Nuante de albastru 0p
-3. Nuante de rosu -1p
+1. Nuante de verde +2 puncte (a fost cea mai buna optiune pentru ca nuantele de verde nu obosesc ochiul)
+2. Nuante de albastru 0 puncte
+3. Nuante de rosu -1 puncte (a fost cea mai nepotrivite pentru ca are sensuri diferite in anumite culturi)
 
 Dupa potrivirea culorilor si textului am ajuns la varianta finala. 
+
 ![](https://github.com/Robertmw/cliw/blob/master/images/paleta_culori.png?raw=true)
+
 ###Cum poate aplicatia noastra sa ofere recunoastere utilizatorilor?
 
 1. Userii pot vota si, pe baza acestuia, va exista un top al lucrarilor +3p
@@ -45,7 +45,7 @@ Pentru a usura experienta utilizatorului am decis sa facem logare atat prin rete
 2. De pe retelele sociale 0p
 3. Ambele optiuni +4p
 
-
+In urma votului am decis ca pozele pot fi urcate atat de pe retelele sociale cat si din calculator, pentru a lua in calcul cazul in care fotografia nu a fost posta pe o retea sociala si va fi shareuita abia dupa ce va fi editata cu aplicatia nostra.
 ###Etape logo:
 
 ![](https://github.com/Robertmw/cliw/blob/master/images/forma_initiala.png?raw=true)
