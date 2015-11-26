@@ -5,11 +5,11 @@ Aplicația va avea și un perete unde vor fi expuse pozele cu opțiunea de filtr
 
 Aplicatia trebuie sa fie user-friendly si securizata (sa asigure protectia informatiilor personale puse la dispozitie de utilizator).
 
-# Actorii
+## Actorii
 
 Diferite tipuri de utilizator
 
-#Scenarii de utilizare
+## Scenarii de utilizare
 
 Pentru toate scenariile de utilizare utilizator la urma initial urmatorii pasi:
 1. Utilizatorul acceseaza aplicatia.
