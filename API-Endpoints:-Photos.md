@@ -38,7 +38,7 @@ To update an existing photo, send a PUT request to /api/photos/:id. Any attribut
 | name | string | The photo's name. | true |
 | likes_no | number | The no of likes. | true |
 
-The response will be a JSON object with a key called `photo`. The value of this will be a lesson object which contains the standard lesson attributes (see [List all photos] (https://github.com/Robertmw/imagistral/wiki/_new#list-all-photos))
+The response will be a JSON object with a key called `photo`. The value of this will be a photo object which contains the standard photo attributes (see [List all photos] (https://github.com/Robertmw/imagistral/wiki/_new#list-all-photos))
 
 ## Delete a photo
 To delete a specific photo details send a `DELETE` request to `api/photos/:id`.
