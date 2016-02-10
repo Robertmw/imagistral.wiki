@@ -13,10 +13,10 @@ Imagistral
 11.Creion
 12. Desenarea
 13.Adaugare text
-14.Adaugare Layer
+14.Adaugare layer
 15.Stergere layer
 16.Rotire layer
-17.Supraunerea mai mltor layere
+17.Supraunerea mai multor layere
 18.Schimbarea culorilor
 19. Wall
 
@@ -92,7 +92,7 @@ Dupa setarea acestora apasati __Create__
 
 18.**Schimabrea culori** din meniul adresat culorilor, putem sa introduce col HEX pentru culoarea dorita sau sa o selectam din color picker
 ![Color menu]
-(https://raw.githubusercontent.com/Robertmw/imagistral/master/screenshots/color_menu.png)
+(https://raw.githubusercontent.com/Robertmw/imagistral/master/screenshots/color_meniu.png)
 
 
 19.**Wall**: aici sunt toate imaginiile publicate.
