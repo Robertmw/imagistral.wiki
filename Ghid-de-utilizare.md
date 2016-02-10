@@ -14,3 +14,15 @@ Pentru a crea un canvas nou apasati butonul **New Canvas**
 La creare puteti sa introduceti inaltimea si latimea dorita pentru nou canvas sau sa folositi setarile de default pentru o coperta de Facebook.
 Dupa setarea acestora apasati **Create**
 ![Crearea unui canvas nou](https://raw.githubusercontent.com/Robertmw/imagistral/master/screenshots/create_new_canvas2.png)  
+
+Acesta este suprafata de lucru dupa ce ati introduc o imagine:
+
+(https://raw.githubusercontent.com/Robertmw/imagistral/master/screenshots/after_import.png)  
+
+Pentru a redenumi imaginea, adaugati un nou text in coltul de sus, stanga.
+
+(https://raw.githubusercontent.com/Robertmw/imagistral/master/screenshots/rename.png)  
+
+Pentru a publica imaginea pe wall, apasati butonul **Publish**
+
+(https://raw.githubusercontent.com/Robertmw/imagistral/master/screenshots/publish.png)  
