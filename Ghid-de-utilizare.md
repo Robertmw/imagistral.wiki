@@ -10,8 +10,8 @@ Imagistral
 8. Zoom IN/OUT
 9. Delete Canvas
 10. Vezi Wall-ul
-11.Creion
-12.Desenarea
+11. Creion
+12. Desenarea
 13.Adaugare text
 14.Adaugare layer
 15.Stergere layer
