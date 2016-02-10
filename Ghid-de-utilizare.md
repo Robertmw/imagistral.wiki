@@ -12,12 +12,12 @@ Imagistral
 10. Vezi Wall-ul
 11. Creion
 12. Desenarea
-13.Adaugare text
-14.Adaugare layer
-15.Stergere layer
-16.Rotire layer
-17.Supraunerea mai multor layere
-18.Schimbarea culorilor
+13. Adaugare text
+14. Adaugare layer
+15. Stergere layer
+16. Rotire layer
+17. Supraunerea mai multor layere
+18. Schimbarea culorilor
 19. Wall
 
 
